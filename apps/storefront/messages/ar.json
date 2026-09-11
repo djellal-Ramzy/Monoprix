@@ -1,0 +1,133 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "retry": "إعادة المحاولة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "search": "بحث",
+    "noResults": "لا توجد نتائج"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "categories": "التصنيفات",
+    "brands": "العلامات التجارية",
+    "cart": "السلة",
+    "account": "حسابي",
+    "orders": "طلباتي",
+    "wishlist": "المفضلة",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج"
+  },
+  "home": {
+    "hero": {
+      "title": "تسوق بذوق",
+      "subtitle": "أفضل المنتجات بأسعار لا تُنافس",
+      "cta": "تسوق الآن"
+    },
+    "featuredProducts": "منتجات مميزة",
+    "newArrivals": "وصل حديثاً",
+    "categories": "تصفح التصنيفات",
+    "brands": "العلامات التجارية"
+  },
+  "product": {
+    "addToCart": "أضف إلى السلة",
+    "addToWishlist": "أضف للمفضلة",
+    "outOfStock": "نفذ المخزون",
+    "inStock": "متوفر",
+    "price": "السعر",
+    "compareAtPrice": "السعر الأصلي",
+    "reviews": "تقييمات",
+    "description": "الوصف",
+    "variants": "الخيارات",
+    "sku": "رمز المنتج",
+    "share": "مشاركة"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلتك فارغة",
+    "continueShopping": "متابعة التسوق",
+    "checkout": "إتمام الشراء",
+    "subtotal": "المجموع الجزئي",
+    "discount": "الخصم",
+    "shipping": "الشحن",
+    "total": "الإجمالي",
+    "remove": "حذف",
+    "couponPlaceholder": "أدخل كود الخصم",
+    "applyCoupon": "تطبيق",
+    "couponApplied": "تم تطبيق كود الخصم",
+    "freeShipping": "شحن مجاني"
+  },
+  "checkout": {
+    "title": "إتمام الطلب",
+    "shippingInfo": "معلومات الشحن",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "phone": "رقم الهاتف",
+    "wilaya": "الولاية",
+    "commune": "البلدية",
+    "address": "العنوان",
+    "deliveryType": "نوع التوصيل",
+    "homeDelivery": "توصيل للمنزل",
+    "stopDesk": "سحب من الوكالة",
+    "orderSummary": "ملخص الطلب",
+    "placeOrder": "تأكيد الطلب",
+    "paymentMethod": "طريقة الدفع",
+    "cod": "الدفع عند الاستلام",
+    "notes": "ملاحظات",
+    "termsText": "بتأكيد الطلب توافق على",
+    "termsLink": "شروط الاستخدام"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "loginSuccess": "تم تسجيل الدخول بنجاح",
+    "logoutSuccess": "تم تسجيل الخروج"
+  },
+  "account": {
+    "profile": "الملف الشخصي",
+    "orders": "طلباتي",
+    "addresses": "عناوين التوصيل",
+    "wishlist": "المفضلة",
+    "settings": "الإعدادات"
+  },
+  "order": {
+    "number": "رقم الطلب",
+    "date": "تاريخ الطلب",
+    "status": {
+      "PENDING": "في الانتظار",
+      "CONFIRMED": "مؤكد",
+      "PROCESSING": "قيد التجهيز",
+      "READY_TO_SHIP": "جاهز للشحن",
+      "SHIPPED": "تم الشحن",
+      "OUT_FOR_DELIVERY": "خرج للتوصيل",
+      "DELIVERED": "تم التوصيل",
+      "CANCELLED": "ملغى",
+      "REFUSED": "مرفوض",
+      "RETURNED": "مُرجَع",
+      "FAILED": "فشل"
+    },
+    "track": "تتبع الطلب",
+    "details": "تفاصيل الطلب"
+  },
+  "meta": {
+    "siteTitle": "Monoprix الجزائر",
+    "siteDescription": "تسوق أفضل المنتجات في الجزائر مع توصيل سريع لجميع الولايات"
+  }
+}

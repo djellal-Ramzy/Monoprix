@@ -1,0 +1,10 @@
+{
+  "name": "@monoprix/shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "lint": "eslint src"
+  }
+}

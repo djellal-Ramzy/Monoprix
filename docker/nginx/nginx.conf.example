@@ -1,0 +1,52 @@
+# Example reverse proxy for production. Do not put secrets here.
+# Point upstreams at container hostnames on the edge network.
+
+upstream api {
+    server api:4000;
+}
+
+upstream storefront {
+    server storefront:3000;
+}
+
+upstream admin {
+    server admin:3001;
+}
+
+server {
+    listen 80;
+    server_name example.dz www.example.dz;
+
+    client_max_body_size 10m;
+
+    location /api/ {
+        proxy_pass http://api;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location / {
+        proxy_pass http://storefront;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+server {
+    listen 80;
+    server_name admin.example.dz;
+
+    client_max_body_size 10m;
+
+    location / {
+        proxy_pass http://admin;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
