@@ -1,0 +1,133 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "categories": "Catégories",
+    "brands": "Marques",
+    "cart": "Panier",
+    "account": "Mon compte",
+    "orders": "Mes commandes",
+    "wishlist": "Favoris",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Se déconnecter"
+  },
+  "home": {
+    "hero": {
+      "title": "Achetez avec style",
+      "subtitle": "Les meilleurs produits aux prix les plus compétitifs",
+      "cta": "Acheter maintenant"
+    },
+    "featuredProducts": "Produits vedettes",
+    "newArrivals": "Nouveautés",
+    "categories": "Parcourir les catégories",
+    "brands": "Nos marques"
+  },
+  "product": {
+    "addToCart": "Ajouter au panier",
+    "addToWishlist": "Ajouter aux favoris",
+    "outOfStock": "Rupture de stock",
+    "inStock": "En stock",
+    "price": "Prix",
+    "compareAtPrice": "Prix original",
+    "reviews": "Avis",
+    "description": "Description",
+    "variants": "Options",
+    "sku": "Référence",
+    "share": "Partager"
+  },
+  "cart": {
+    "title": "Mon panier",
+    "empty": "Votre panier est vide",
+    "continueShopping": "Continuer mes achats",
+    "checkout": "Passer la commande",
+    "subtotal": "Sous-total",
+    "discount": "Réduction",
+    "shipping": "Livraison",
+    "total": "Total",
+    "remove": "Supprimer",
+    "couponPlaceholder": "Entrez votre code promo",
+    "applyCoupon": "Appliquer",
+    "couponApplied": "Code promo appliqué",
+    "freeShipping": "Livraison gratuite"
+  },
+  "checkout": {
+    "title": "Finaliser la commande",
+    "shippingInfo": "Informations de livraison",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "phone": "Téléphone",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Adresse",
+    "deliveryType": "Type de livraison",
+    "homeDelivery": "Livraison à domicile",
+    "stopDesk": "Retrait en agence",
+    "orderSummary": "Récapitulatif de la commande",
+    "placeOrder": "Confirmer la commande",
+    "paymentMethod": "Mode de paiement",
+    "cod": "Paiement à la livraison",
+    "notes": "Notes",
+    "termsText": "En confirmant, vous acceptez nos",
+    "termsLink": "Conditions d'utilisation"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "forgotPassword": "Mot de passe oublié?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "noAccount": "Pas encore de compte?",
+    "hasAccount": "Déjà un compte?",
+    "loginSuccess": "Connexion réussie",
+    "logoutSuccess": "Déconnexion réussie"
+  },
+  "account": {
+    "profile": "Mon profil",
+    "orders": "Mes commandes",
+    "addresses": "Mes adresses",
+    "wishlist": "Mes favoris",
+    "settings": "Paramètres"
+  },
+  "order": {
+    "number": "Numéro de commande",
+    "date": "Date",
+    "status": {
+      "PENDING": "En attente",
+      "CONFIRMED": "Confirmée",
+      "PROCESSING": "En préparation",
+      "READY_TO_SHIP": "Prête à expédier",
+      "SHIPPED": "Expédiée",
+      "OUT_FOR_DELIVERY": "En cours de livraison",
+      "DELIVERED": "Livrée",
+      "CANCELLED": "Annulée",
+      "REFUSED": "Refusée",
+      "RETURNED": "Retournée",
+      "FAILED": "Échouée"
+    },
+    "track": "Suivre la commande",
+    "details": "Détails de la commande"
+  },
+  "meta": {
+    "siteTitle": "Monoprix Algérie",
+    "siteDescription": "Achetez les meilleurs produits en Algérie avec une livraison rapide dans toutes les wilayas"
+  }
+}

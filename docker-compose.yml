@@ -1,0 +1,118 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: monoprix-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-monoprix}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-monoprix}
+      POSTGRES_DB: ${POSTGRES_DB:-monoprix}
+    ports:
+      - '${POSTGRES_PORT:-5432}:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-monoprix} -d ${POSTGRES_DB:-monoprix}']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - monoprix-internal
+
+  redis:
+    image: redis:7-alpine
+    container_name: monoprix-redis
+    restart: unless-stopped
+    command: ['redis-server', '--appendonly', 'yes']
+    ports:
+      - '${REDIS_PORT:-6379}:6379'
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - monoprix-internal
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/api.Dockerfile
+      target: development
+    container_name: monoprix-api
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgresql://${POSTGRES_USER:-monoprix}:${POSTGRES_PASSWORD:-monoprix}@postgres:5432/${POSTGRES_DB:-monoprix}?schema=public
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_URL: redis://redis:6379
+    ports:
+      - '${API_PORT:-4000}:4000'
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./apps/api:/usr/src/app/apps/api
+      - ./packages:/usr/src/app/packages
+    networks:
+      - monoprix-internal
+      - monoprix-edge
+    profiles:
+      - full
+
+  storefront:
+    build:
+      context: .
+      dockerfile: docker/storefront.Dockerfile
+      target: development
+    container_name: monoprix-storefront
+    restart: unless-stopped
+    environment:
+      NODE_ENV: development
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:4000/api/v1}
+    ports:
+      - '${STOREFRONT_PORT:-3000}:3000'
+    volumes:
+      - ./apps/storefront:/usr/src/app/apps/storefront
+      - ./packages:/usr/src/app/packages
+    networks:
+      - monoprix-edge
+    profiles:
+      - full
+
+  admin:
+    build:
+      context: .
+      dockerfile: docker/admin.Dockerfile
+      target: development
+    container_name: monoprix-admin
+    restart: unless-stopped
+    environment:
+      NODE_ENV: development
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:4000/api/v1}
+    ports:
+      - '${ADMIN_PORT:-3001}:3001'
+    volumes:
+      - ./apps/admin:/usr/src/app/apps/admin
+      - ./packages:/usr/src/app/packages
+    networks:
+      - monoprix-edge
+    profiles:
+      - full
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  monoprix-internal:
+    driver: bridge
+  monoprix-edge:
+    driver: bridge

@@ -1,0 +1,32 @@
+{
+  "name": "monoprix-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Production-ready Algerian e-commerce platform (storefront, admin, API)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:api": "npm run start:dev -w @monoprix/api",
+    "dev:storefront": "npm run dev -w @monoprix/storefront",
+    "dev:admin": "npm run dev -w @monoprix/admin",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run test --workspaces --if-present",
+    "db:generate": "npm run prisma:generate -w @monoprix/api",
+    "db:migrate": "npm run prisma:migrate -w @monoprix/api",
+    "db:studio": "npm run prisma:studio -w @monoprix/api"
+  },
+  "engines": {
+    "node": ">=20.11.0",
+    "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.5.3"
+  }
+}

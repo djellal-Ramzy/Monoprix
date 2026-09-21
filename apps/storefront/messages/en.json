@@ -1,0 +1,133 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "noResults": "No results found"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "categories": "Categories",
+    "brands": "Brands",
+    "cart": "Cart",
+    "account": "My Account",
+    "orders": "My Orders",
+    "wishlist": "Wishlist",
+    "login": "Login",
+    "register": "Create Account",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero": {
+      "title": "Shop with Style",
+      "subtitle": "The best products at unbeatable prices",
+      "cta": "Shop Now"
+    },
+    "featuredProducts": "Featured Products",
+    "newArrivals": "New Arrivals",
+    "categories": "Browse Categories",
+    "brands": "Our Brands"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addToWishlist": "Add to Wishlist",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "price": "Price",
+    "compareAtPrice": "Original Price",
+    "reviews": "Reviews",
+    "description": "Description",
+    "variants": "Options",
+    "sku": "SKU",
+    "share": "Share"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "total": "Total",
+    "remove": "Remove",
+    "couponPlaceholder": "Enter coupon code",
+    "applyCoupon": "Apply",
+    "couponApplied": "Coupon applied",
+    "freeShipping": "Free shipping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingInfo": "Shipping Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Street Address",
+    "deliveryType": "Delivery Type",
+    "homeDelivery": "Home Delivery",
+    "stopDesk": "Stop Desk Pickup",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "paymentMethod": "Payment Method",
+    "cod": "Cash on Delivery",
+    "notes": "Order Notes",
+    "termsText": "By placing your order you agree to our",
+    "termsLink": "Terms of Service"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset Password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Logged in successfully",
+    "logoutSuccess": "Logged out successfully"
+  },
+  "account": {
+    "profile": "Profile",
+    "orders": "My Orders",
+    "addresses": "Delivery Addresses",
+    "wishlist": "Wishlist",
+    "settings": "Settings"
+  },
+  "order": {
+    "number": "Order Number",
+    "date": "Order Date",
+    "status": {
+      "PENDING": "Pending",
+      "CONFIRMED": "Confirmed",
+      "PROCESSING": "Processing",
+      "READY_TO_SHIP": "Ready to Ship",
+      "SHIPPED": "Shipped",
+      "OUT_FOR_DELIVERY": "Out for Delivery",
+      "DELIVERED": "Delivered",
+      "CANCELLED": "Cancelled",
+      "REFUSED": "Refused",
+      "RETURNED": "Returned",
+      "FAILED": "Failed"
+    },
+    "track": "Track Order",
+    "details": "Order Details"
+  },
+  "meta": {
+    "siteTitle": "Monoprix Algeria",
+    "siteDescription": "Shop the best products in Algeria with fast delivery to all wilayas"
+  }
+}
