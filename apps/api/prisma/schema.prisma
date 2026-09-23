@@ -471,7 +471,7 @@ model ProductVariant {
 
   product      Product                     @relation(fields: [productId], references: [id], onDelete: Cascade)
   optionValues ProductVariantOptionValue[]
-  inventory    Inventory?
+  inventories  Inventory[]
   reservations InventoryReservation[]
   cartItems    CartItem[]
   wishlistItems WishlistItem[]

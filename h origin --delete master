@@ -1,0 +1,32 @@
+[33mcommit f05efa3200bccc178bde0dc2ccaf89c8ee97fa69[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Merge: 9c5b15d 305e436
+Author: Djellal Ramzi <djellal.ramzi.1995@gmail.com>
+Date:   Mon Sep 21 14:30:56 2026 +0200
+
+    fix: resolve README merge conflict
+
+[33mcommit 305e436ef7a566187607abc5c3ea1ba12c85c20b[m[33m ([m[1;31morigin/master[m[33m, [m[1;32mmaster[m[33m)[m
+Author: Djellal Ramzi <djellal.ramzi.1995@gmail.com>
+Date:   Mon Sep 21 12:43:31 2026 +0200
+
+    docs: add professional README and platform documentation
+    
+    Co-authored-by: Cursor <cursoragent@cursor.com>
+
+[33mcommit 345e94bd678c942129527ddbb2700e3fd129ac09[m
+Author: Djellal Ramzi <djellal.ramzi.1995@gmail.com>
+Date:   Mon Sep 21 11:54:57 2026 +0200
+
+    add line test
+
+[33mcommit 9c5b15d7c64b2f611e02fa10e2334cda14b61d16[m
+Author: Djellal Ramzi <69961069+djellal-Ramzy@users.noreply.github.com>
+Date:   Fri Sep 11 19:45:18 2026 +0200
+
+    Initial commit
+
+[33mcommit ac9ee7a331646cc0529f9976ad6c1ff7c68a566c[m
+Author: Djellal Ramzi <djellal.ramzi.1995@gmail.com>
+Date:   Fri Sep 11 17:05:52 2026 +0200
+
+    chore: initialize monorepo
