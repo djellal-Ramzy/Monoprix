@@ -28,7 +28,28 @@ module.exports = {
   },
   overrides: [
     {
-      files: ['apps/admin/**/*.js', 'apps/storefront/**/*.js', 'packages/ui/**/*.js'],
+      files: ['**/*.ts', '**/*.tsx'],
+      parser: '@typescript-eslint/parser',
+      plugins: ['@typescript-eslint'],
+      extends: ['plugin:@typescript-eslint/recommended'],
+      parserOptions: {
+        ecmaVersion: 2022,
+        sourceType: 'module',
+        ecmaFeatures: {
+          jsx: true,
+        },
+      },
+      rules: {
+        'no-unused-vars': 'off',
+        '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
+      },
+    },
+    {
+      files: [
+        'apps/admin/**/*.{js,jsx,ts,tsx}',
+        'apps/storefront/**/*.{js,jsx,ts,tsx}',
+        'packages/ui/**/*.{js,jsx,ts,tsx}',
+      ],
       extends: ['plugin:react/recommended', 'plugin:react/jsx-runtime'],
       env: {
         browser: true,
@@ -37,6 +58,10 @@ module.exports = {
       rules: {
         'react/prop-types': 'off',
       },
+    },
+    {
+      files: ['apps/api/**/*.ts', 'packages/shared/**/*.ts'],
+      env: { node: true },
     },
     {
       files: ['apps/api/**/*.js'],

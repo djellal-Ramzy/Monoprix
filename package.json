@@ -8,11 +8,13 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev --workspaces --if-present",
-    "dev:api": "npm run start:dev -w @monoprix/api",
-    "dev:storefront": "npm run dev -w @monoprix/storefront",
-    "dev:admin": "npm run dev -w @monoprix/admin",
-    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run build:packages && npm run dev --workspaces --if-present",
+    "dev:api": "npm run build -w @monoprix/shared && npm run db:generate && npm run start:dev -w @monoprix/api",
+    "dev:storefront": "npm run build:packages && npm run dev -w @monoprix/storefront",
+    "dev:admin": "npm run build:packages && npm run dev -w @monoprix/admin",
+    "build:packages": "npm run build -w @monoprix/shared && npm run build -w @monoprix/ui",
+    "build": "npm run build:packages && npm run db:generate && npm run build -w @monoprix/api && npm run build -w @monoprix/storefront && npm run build -w @monoprix/admin",
+    "typecheck": "npm run build:packages && npm run db:generate && npm run typecheck -w @monoprix/api && npm run typecheck -w @monoprix/storefront && npm run typecheck -w @monoprix/admin",
     "lint": "npm run lint --workspaces --if-present",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -28,6 +30,8 @@
   "devDependencies": {
     "@babel/eslint-parser": "^7.29.9",
     "@babel/plugin-syntax-decorators": "^7.29.7",
+    "@typescript-eslint/eslint-plugin": "^8.71.2",
+    "@typescript-eslint/parser": "^8.71.2",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.37.5",
     "prettier": "^3.5.3",

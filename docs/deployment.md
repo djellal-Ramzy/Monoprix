@@ -24,7 +24,7 @@
 
 ## CI
 
-`.github/workflows/ci.yml` runs on `main` and `develop`: `npm ci`, lint, Prisma generate, test, build.
+`.github/workflows/ci.yml` runs on `main` and `develop`: `npm ci`, lint, Prisma generate, test, strict TypeScript checks, and build. Workspace package outputs are built before their consumers in the root build and Docker build stages.
 
 Deployment secrets and CD to a host are intentionally not configured yet.
 

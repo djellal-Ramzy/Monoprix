@@ -43,6 +43,7 @@ tmp/
 temp/
 *.tmp
 *.temp
+*.tsbuildinfo
 
 # Test artifacts
 playwright-report/

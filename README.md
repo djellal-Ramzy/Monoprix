@@ -63,13 +63,13 @@ See [docs/architecture.md](docs/architecture.md) for design decisions.
 
 | Layer | Stack |
 | --- | --- |
-| Storefront & Admin | Next.js (App Router), React, JavaScript, Tailwind CSS, Redux Toolkit, RTK Query, next-intl |
-| API | NestJS, JavaScript, REST `/api/v1`, Prisma, PostgreSQL, Redis, BullMQ |
+| Storefront & Admin | Next.js (App Router), React, TypeScript, Tailwind CSS, Redux Toolkit, RTK Query, next-intl |
+| API | NestJS, TypeScript, REST `/api/v1`, Prisma, PostgreSQL, Redis, BullMQ |
 | Auth | JWT access tokens, hashed refresh tokens (revocable), RBAC (`CUSTOMER`, `ADMIN`, `MANAGER`, `STAFF`) |
 | Media | Cloudinary (`publicId`, `secureUrl`, resource metadata) |
 | Infra | Docker Compose, Nginx-ready reverse proxy, GitHub Actions |
 
-JavaScript is used across apps. Do not introduce TypeScript without an explicit project decision.
+Application and package implementation code uses TypeScript/TSX with strict checking. CommonJS files remain only for tooling configurations that require them.
 
 ## API contract
 
@@ -246,11 +246,12 @@ Schema details: [docs/database.md](docs/database.md)
 
 ```bash
 npm run lint
+npm run typecheck
 npm test
 npm run build
 ```
 
-CI on `main` and `develop`: install → lint → Prisma generate → test → build.
+CI on `main` and `develop`: install → lint → Prisma generate → test → strict TypeScript checks → build.
 
 **Branches:** `main`, `develop`, `feature/*`, `fix/*`, `hotfix/*`
 
@@ -343,13 +344,13 @@ Détails : [docs/architecture.md](docs/architecture.md)
 
 | Couche | Technologies |
 | --- | --- |
-| Boutique et admin | Next.js (App Router), React, JavaScript, Tailwind CSS, Redux Toolkit, RTK Query, next-intl |
-| API | NestJS, JavaScript, REST `/api/v1`, Prisma, PostgreSQL, Redis, BullMQ |
+| Boutique et admin | Next.js (App Router), React, TypeScript, Tailwind CSS, Redux Toolkit, RTK Query, next-intl |
+| API | NestJS, TypeScript, REST `/api/v1`, Prisma, PostgreSQL, Redis, BullMQ |
 | Auth | JWT d’accès, refresh hashés et révocables, RBAC (`CUSTOMER`, `ADMIN`, `MANAGER`, `STAFF`) |
 | Médias | Cloudinary (`publicId`, `secureUrl`, métadonnées) |
 | Infra | Docker Compose, Nginx, GitHub Actions |
 
-JavaScript est utilisé partout. N’introduisez pas TypeScript sans décision explicite du projet.
+Le code applicatif et les packages sont écrits en TypeScript/TSX avec vérification stricte. Les fichiers CommonJS sont conservés uniquement pour les configurations d’outils qui l’exigent.
 
 ## Contrat API
 
@@ -520,11 +521,12 @@ Schéma : [docs/database.md](docs/database.md)
 
 ```bash
 npm run lint
+npm run typecheck
 npm test
 npm run build
 ```
 
-CI sur `main` et `develop` : install → lint → Prisma generate → tests → build.
+CI sur `main` et `develop` : install → lint → Prisma generate → tests → vérification stricte TypeScript → build.
 
 **Branches :** `main`, `develop`, `feature/*`, `fix/*`, `hotfix/*`
 
@@ -619,13 +621,13 @@ PostgreSQL هو سجل النظام. Redis للتخزين المؤقت، تحد�
 
 | الطبقة | التقنيات |
 | --- | --- |
-| المتجر والإدارة | Next.js (App Router)، React، JavaScript، Tailwind CSS، Redux Toolkit، RTK Query، next-intl |
-| الواجهة الخلفية | NestJS، JavaScript، REST `/api/v1`، Prisma، PostgreSQL، Redis، BullMQ |
+| المتجر والإدارة | Next.js (App Router)، React، TypeScript، Tailwind CSS، Redux Toolkit، RTK Query، next-intl |
+| الواجهة الخلفية | NestJS، TypeScript، REST `/api/v1`، Prisma، PostgreSQL، Redis، BullMQ |
 | المصادقة | JWT للوصول، توكنات تحديث مُرمَّزة وقابلة للإلغاء، أدوار (`CUSTOMER`، `ADMIN`، `MANAGER`، `STAFF`) |
 | الوسائط | Cloudinary (`publicId`، `secureUrl`، بيانات المورد) |
 | البنية | Docker Compose، Nginx، GitHub Actions |
 
-المشروع مكتوب بـ JavaScript. لا تُدخل TypeScript دون قرار صريح.
+كود التطبيقات والحزم مكتوب بـ TypeScript/TSX مع فحص صارم للأنواع. تُحفظ ملفات CommonJS فقط لإعدادات الأدوات التي تتطلبها.
 
 ## عقد واجهة البرمجة
 
@@ -796,6 +798,7 @@ docker compose --profile full up --build
 
 ```bash
 npm run lint
+npm run typecheck
 npm test
 npm run build
 ```

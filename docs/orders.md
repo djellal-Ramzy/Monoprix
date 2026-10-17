@@ -18,7 +18,7 @@ The order lifecycle in Monoprix is strict. Orders must flow logically from creat
 
 ## Enforced Transitions
 
-Transitions are enforced by `packages/shared/src/order-state-machine.js`.
+Transitions are enforced by `packages/shared/src/order-state-machine.ts`.
 
 **Valid Example:**
 `PENDING` -> `CONFIRMED` -> `PROCESSING` -> `READY_TO_SHIP`

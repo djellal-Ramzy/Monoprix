@@ -18,6 +18,8 @@
 | `npm run dev:admin` | Next.js :3001 |
 | `npm run db:generate` | Prisma Client |
 | `npm run db:migrate` | Prisma migrate (when migrations are introduced) |
+| `npm run typecheck` | Strict TypeScript checks for API, storefront, and admin |
+| `npm run build:packages` | Build shared workspace package outputs required by applications |
 | `npm run lint` | Workspace lint |
 | `npm test` | Workspace tests (`--passWithNoTests` until suites grow) |
 | `npm run build` | Workspace builds |
@@ -30,7 +32,7 @@ Local JWT secrets must not be reused in staging or production.
 
 ## Tests
 
-- API: Jest unit (`*.spec.js` under `src`), e2e config at `apps/api/test` when added
+- API: Jest unit (`*.spec.ts` under `src`), e2e config at `apps/api/test` when added
 - Frontends: add component/e2e tests next to features; do not bulk-generate dummy tests
 
 ## Logging
