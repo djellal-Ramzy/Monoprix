@@ -20,7 +20,7 @@ export const productsApi = baseApi.injectEndpoints({
       providesTags: ['Product'],
     }),
     getFeaturedProducts: builder.query<
-      ApiResponse<unknown>,
+      ApiResponse<Product[] | ProductCollection>,
       ProductQuery['locale'] | void
     >({
       query: (locale = 'ar') => ({
@@ -29,7 +29,7 @@ export const productsApi = baseApi.injectEndpoints({
       }),
       providesTags: ['Product'],
     }),
-    getProductBySlug: builder.query<ApiResponse<unknown>, ProductSlugQuery>({
+    getProductBySlug: builder.query<ApiResponse<Product>, ProductSlugQuery>({
       query: ({ slug, locale = 'ar' }) => ({
         url: `products/${slug}`,
         params: { locale },

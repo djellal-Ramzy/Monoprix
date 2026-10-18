@@ -29,7 +29,7 @@ export function FeaturedProducts() {
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             {(products as Product[]).slice(0, 4).map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}
             {!productQuery.isLoading && products.length === 0 && <p className="col-span-full rounded-xl border bg-card p-8 text-center text-muted-foreground">Aucun produit à afficher pour le moment.</p>}
-            {productQuery.isLoading && [0, 1, 2, 3].map((item) => <div key={item} className="h-72 animate-pulse rounded-2xl bg-muted" />)}
+            {productQuery.isLoading && [0, 1, 2, 3].map((item) => <div key={item} aria-hidden="true" className="h-72 animate-pulse rounded-2xl bg-muted" />)}
           </div>}
       </div>
     </section>
