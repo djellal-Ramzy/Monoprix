@@ -20,7 +20,7 @@ export default async function DashboardPage(): Promise<ReactElement> {
     <div className="space-y-6">
       <PageHeader title={t('title')} />
 
-      {/* Stats overview — placeholder data, connect RTK Query in Phase 3 */}
+      <div className="mb-4 rounded-lg border border-dashed bg-muted/30 p-4 text-sm text-muted-foreground">Les indicateurs se synchronisent avec les données de vente dès que l&apos;API analytics est disponible.</div>
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         <StatCard
           label={t('totalRevenue')}

@@ -4,8 +4,8 @@
 
 @layer base {
   :root {
-    /* Monoprix brand palette — deep indigo + warm accent */
-    --background: 0 0% 100%;
+    /* Monoprix brand palette — fresh red, ink, and warm neutrals */
+    --background: 36 33% 98%;
     --foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
@@ -14,7 +14,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
 
-    --primary: 243 75% 52%;
+    --primary: 348 82% 43%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 210 40% 96%;
@@ -31,7 +31,7 @@
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 243 75% 52%;
+    --ring: 348 82% 43%;
 
     --radius: 0.625rem;
   }

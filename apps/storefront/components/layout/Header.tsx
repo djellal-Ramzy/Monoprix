@@ -1,6 +1,7 @@
 import { Link } from '../../i18n/routing';
 import { useTranslations } from 'next-intl';
 import type { ReactElement } from 'react';
+import { ShoppingBag, Search } from 'lucide-react';
 
 export function Header(): ReactElement {
   const t = useTranslations('nav');
@@ -27,16 +28,13 @@ export function Header(): ReactElement {
           </nav>
         </div>
         
-        <div className="flex items-center gap-4">
-          <Link href="/login" className="text-sm font-medium text-foreground/60 transition-colors hover:text-foreground">
-            {t('login')}
+        <div className="flex items-center gap-2 md:gap-4">
+          <button aria-label={t('search')} className="hidden rounded-full p-2 text-foreground/60 transition-colors hover:bg-muted hover:text-foreground sm:inline-flex"><Search /></button>
+          <Link href="/login" className="hidden text-sm font-medium text-foreground/60 transition-colors hover:text-foreground sm:inline-flex">{t('login')}</Link>
+          <Link href="/cart" aria-label={t('cart')} className="relative rounded-full p-2 text-foreground/60 transition-colors hover:bg-muted hover:text-foreground">
+            <ShoppingBag />
+            <span className="absolute -right-1 -top-1 flex size-5 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">0</span>
           </Link>
-          <button className="relative p-2 text-foreground/60 transition-colors hover:text-foreground">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-            <span className="absolute right-0 top-0 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
-              0
-            </span>
-          </button>
         </div>
       </div>
     </header>

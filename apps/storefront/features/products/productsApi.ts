@@ -1,5 +1,6 @@
 import { baseApi } from '../../services/baseApi';
 import type { ApiResponse } from '@monoprix/shared';
+import type { Product, ProductCollection } from './productTypes';
 
 export type ProductQuery = {
   page?: number;
@@ -11,7 +12,7 @@ export type ProductSlugQuery = { slug: string; locale?: ProductQuery['locale'] }
 
 export const productsApi = baseApi.injectEndpoints({
   endpoints: (builder) => ({
-    getProducts: builder.query<ApiResponse<unknown>, ProductQuery>({
+    getProducts: builder.query<ApiResponse<ProductCollection>, ProductQuery>({
       query: ({ page = 1, limit = 24, locale = 'ar' }) => ({
         url: 'products',
         params: { page, limit, locale },
