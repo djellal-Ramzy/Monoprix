@@ -27,6 +27,10 @@ export const cartSlice = createSlice({
     setItemsCount: (state, action: PayloadAction<number>) => {
       state.itemsCount = action.payload;
     },
+    addItem: (state, action: PayloadAction<{ quantity?: number }>) => {
+      state.itemsCount += Math.max(1, action.payload.quantity ?? 1);
+      state.isOpen = true;
+    },
     openCart: (state) => {
       state.isOpen = true;
     },
@@ -36,5 +40,5 @@ export const cartSlice = createSlice({
   },
 });
 
-export const { setGuestToken, setCartId, setItemsCount, openCart, closeCart } = cartSlice.actions;
+export const { setGuestToken, setCartId, setItemsCount, addItem, openCart, closeCart } = cartSlice.actions;
 export default cartSlice.reducer;
