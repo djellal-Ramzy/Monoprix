@@ -6,6 +6,9 @@ module.exports = {
     './components/**/*.{js,jsx,ts,tsx}',
     './features/**/*.{js,jsx,ts,tsx}',
     './lib/**/*.{js,jsx,ts,tsx}',
+    './store/**/*.{js,jsx,ts,tsx}',
+    './services/**/*.{js,jsx,ts,tsx}',
+    './hooks/**/*.{js,jsx,ts,tsx}',
   ],
   theme: {
     extend: {

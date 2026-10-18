@@ -1,0 +1,58 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "categories": "Categories",
+    "brands": "Brands",
+    "inventory": "Inventory",
+    "orders": "Orders",
+    "customers": "Customers",
+    "coupons": "Coupons",
+    "delivery": "Delivery",
+    "analytics": "Analytics",
+    "staff": "Staff",
+    "settings": "Settings"
+  },
+  "shell": {
+    "title": "Monoprix Admin",
+    "admin": "Admin"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "loginSubtitle": "Enter your credentials to access the admin dashboard",
+    "email": "Email address",
+    "emailPlaceholder": "admin@monoprix.dz",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "loginButton": "Sign in",
+    "loggingIn": "Signing in...",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "passwordRequired": "Password is required",
+    "passwordMin": "Password must be at least 6 characters"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalRevenue": "Total Revenue",
+    "revenueChange": "+20.1% from last month",
+    "pendingOrders": "Pending Orders",
+    "ordersChange": "+180.1% from last month"
+  },
+  "pages": {
+    "products": "Products",
+    "categories": "Categories",
+    "brands": "Brands",
+    "inventory": "Inventory",
+    "orders": "Orders",
+    "customers": "Customers",
+    "coupons": "Coupons",
+    "delivery": "Delivery",
+    "analytics": "Analytics",
+    "staff": "Staff",
+    "settings": "Settings"
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "pageUnderConstruction": "This page is under construction. Feature implementation starts in Phase 3."
+  }
+}

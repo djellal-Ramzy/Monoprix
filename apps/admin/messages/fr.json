@@ -1,0 +1,58 @@
+{
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "products": "Produits",
+    "categories": "Catégories",
+    "brands": "Marques",
+    "inventory": "Inventaire",
+    "orders": "Commandes",
+    "customers": "Clients",
+    "coupons": "Coupons",
+    "delivery": "Livraison",
+    "analytics": "Analytiques",
+    "staff": "Personnel",
+    "settings": "Paramètres"
+  },
+  "shell": {
+    "title": "Monoprix Admin",
+    "admin": "Administrateur"
+  },
+  "auth": {
+    "loginTitle": "Connexion à votre compte",
+    "loginSubtitle": "Entrez vos identifiants pour accéder au tableau de bord",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "admin@monoprix.dz",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Entrez votre mot de passe",
+    "loginButton": "Se connecter",
+    "loggingIn": "Connexion en cours...",
+    "emailRequired": "L'e-mail est obligatoire",
+    "emailInvalid": "Veuillez entrer une adresse e-mail valide",
+    "passwordRequired": "Le mot de passe est obligatoire",
+    "passwordMin": "Le mot de passe doit contenir au moins 6 caractères"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "totalRevenue": "Chiffre d'affaires total",
+    "revenueChange": "+20.1% par rapport au mois dernier",
+    "pendingOrders": "Commandes en attente",
+    "ordersChange": "+180.1% par rapport au mois dernier"
+  },
+  "pages": {
+    "products": "Produits",
+    "categories": "Catégories",
+    "brands": "Marques",
+    "inventory": "Inventaire",
+    "orders": "Commandes",
+    "customers": "Clients",
+    "coupons": "Coupons",
+    "delivery": "Livraison",
+    "analytics": "Analytiques",
+    "staff": "Personnel",
+    "settings": "Paramètres"
+  },
+  "common": {
+    "comingSoon": "Bientôt disponible",
+    "pageUnderConstruction": "Cette page est en cours de construction. L'implémentation des fonctionnalités commence en Phase 3."
+  }
+}

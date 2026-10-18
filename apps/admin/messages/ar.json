@@ -1,0 +1,58 @@
+{
+  "navigation": {
+    "dashboard": "لوحة التحكم",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "brands": "العلامات التجارية",
+    "inventory": "المخزون",
+    "orders": "الطلبات",
+    "customers": "العملاء",
+    "coupons": "القسائم",
+    "delivery": "التوصيل",
+    "analytics": "التحليلات",
+    "staff": "الموظفون",
+    "settings": "الإعدادات"
+  },
+  "shell": {
+    "title": "إدارة مونوبري",
+    "admin": "المسؤول"
+  },
+  "auth": {
+    "loginTitle": "تسجيل الدخول إلى حسابك",
+    "loginSubtitle": "أدخل بياناتك للوصول إلى لوحة الإدارة",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "admin@monoprix.dz",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "loginButton": "تسجيل الدخول",
+    "loggingIn": "جارٍ تسجيل الدخول...",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "يرجى إدخال بريد إلكتروني صحيح",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMin": "يجب أن تكون كلمة المرور 6 أحرف على الأقل"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "totalRevenue": "إجمالي الإيرادات",
+    "revenueChange": "+20.1% مقارنة بالشهر الماضي",
+    "pendingOrders": "الطلبات قيد الانتظار",
+    "ordersChange": "+180.1% مقارنة بالشهر الماضي"
+  },
+  "pages": {
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "brands": "العلامات التجارية",
+    "inventory": "المخزون",
+    "orders": "الطلبات",
+    "customers": "العملاء",
+    "coupons": "القسائم",
+    "delivery": "التوصيل",
+    "analytics": "التحليلات",
+    "staff": "الموظفون",
+    "settings": "الإعدادات"
+  },
+  "common": {
+    "comingSoon": "قريباً",
+    "pageUnderConstruction": "هذه الصفحة قيد الإنشاء. يبدأ تطبيق الميزات في المرحلة الثالثة."
+  }
+}
