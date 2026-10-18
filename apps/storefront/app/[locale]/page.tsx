@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 import type { ReactElement } from 'react';
 import { Header } from '../../components/layout/Header';
 import { Footer } from '../../components/layout/Footer';
+import { FeaturedProducts } from '../../components/home/FeaturedProducts';
 
 export default function HomePage(): ReactElement {
   return (
@@ -9,7 +10,7 @@ export default function HomePage(): ReactElement {
       <Header />
       <main className="flex-1">
         <HeroSection />
-        <FeaturedSection />
+        <FeaturedProducts />
       </main>
       <Footer />
     </div>
@@ -41,21 +42,3 @@ function HeroSection(): ReactElement {
   );
 }
 
-function FeaturedSection(): ReactElement {
-  const t = useTranslations('home');
-  return (
-    <section id="products" className="py-16">
-      <div className="container mx-auto px-4">
-        <h2 className="mb-8 text-2xl font-bold text-foreground">
-          {t('featuredProducts')}
-        </h2>
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-          {/* ProductCard components will be inserted here in Phase 2 */}
-          <p className="col-span-full py-16 text-center text-muted-foreground">
-            Products will load here once the API is connected.
-          </p>
-        </div>
-      </div>
-    </section>
-  );
-}
